@@ -52,3 +52,13 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Contratos e serialização
+
+| Página | Descrição |
+| --- | --- |
+| [Status — grupos de serialização para recursos aninhados](Status-Serialization-Groups) | Groups Symfony em `Status` (ex.: `invoice_tax:read` para listagem CT-e com status/cor) |
+
+## Instalação
+
+- [Instalação](Instalacao)

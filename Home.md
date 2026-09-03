@@ -62,3 +62,10 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## Instalação
 
 - [Instalação](Instalacao)
+
+
+## Operação e cron
+
+| Página | Descrição |
+| --- | --- |
+| [Cron central — filtro de tenants por servidor](Cron-Central-Filter-Tenants-By-Server) | `app:cron:run --server` limita jobs `tenant` ao `server_id` do host (evita falhas cross-host) |

@@ -3,6 +3,8 @@
 * [Wiki complementar](https://github.com/ControleOnline/app-community/wiki)
 * **Contratos**
   * [Status — grupos de serialização](Status-Serialization-Groups)
+* **Operação**
+  * [Cron central — filtro tenants por servidor](Cron-Central-Filter-Tenants-By-Server)
 * [Instalação](Instalacao)
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
